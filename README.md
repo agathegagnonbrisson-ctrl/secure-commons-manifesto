@@ -17,3 +17,4 @@ Bridging historical lessons in wealth taxation (from the 15th-century Florentine
 This document belongs to no one: it is designed to be copied, translated, forked, and implemented by researchers, legal scholars, developers, and citizens worldwide.
 
 #GlobalCommons #OpenScience #DataTrusts #WealthRedistribution #ExistentialRisk
+
